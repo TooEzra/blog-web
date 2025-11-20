@@ -32,7 +32,7 @@ mongoose.connect(process.env.MONGO_URI)
     console.log('MongoDB Connected Successfully!');
     app.listen(PORT, () => {
       console.log(`Server running on http://localhost:${PORT}`);
-      console.log(`Register now: http://localhost:5173/register`);
+      //console.log(`Register now: http://localhost:5173/register`);
     });
   })
   .catch(err => {

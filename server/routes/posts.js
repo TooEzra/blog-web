@@ -4,7 +4,10 @@ import { protect } from '../middleware/auth.js';
 
 const router = express.Router();
 
+// EVERYONE CAN READ POSTS — THIS IS CORRECT
 router.get('/', getPosts);
-router.post('/', protect, createPost);  // ← THIS WAS MISSING protect BEFORE!!
+
+// ONLY LOGGED IN CAN CREATE
+router.post('/', protect, createPost);
 
 export default router;
