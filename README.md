@@ -1,4 +1,4 @@
-# Ezra's MERN Blog –  PLP Project  
+# Ezra's MERN Blog –  PLP july cohort Project  
 https://resplendent-syrniki-4a86a9.netlify.app/
 **Full-Stack Blog Application with Authentication & Image Upload**  
 **100% Complete • Fully Working • Professional Grade**
